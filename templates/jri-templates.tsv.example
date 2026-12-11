@@ -1,0 +1,12 @@
+# fetch_jri_templates.sh 매니페스트 예시
+# 이 파일을 ~/.config/ji-project-template/jri-templates.tsv 로 복사하고 <DRIVE_FILE_ID> 를 실제 fileId 로 바꾼다.
+# fileId 는 공개 저장소에 커밋하지 않는다. 원내 공유 자료에서 받는다.
+# 형식: <fileId><TAB><subdir: research-design|report><TAB><파일명>
+<DRIVE_FILE_ID>	research-design	연구설계심의_서식_최종(260401).hwp
+<DRIVE_FILE_ID>	research-design	참고1. 연구설계심의 서식 작성요령.hwpx
+<DRIVE_FILE_ID>	research-design	참고1. 연구설계심의 서식 작성요령.docx
+<DRIVE_FILE_ID>	research-design	참고1. 연구설계심의 서식 작성요령.pdf
+<DRIVE_FILE_ID>	research-design	[참고]timeline - 2026-정책-ooo-과제명.xlsx
+<DRIVE_FILE_ID>	report	연구보고서_서식.hwpx
+<DRIVE_FILE_ID>	report	250624_인용표기방법.pdf
+<DRIVE_FILE_ID>	report	250624_인용표기방법.hwp
